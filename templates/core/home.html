@@ -1,0 +1,283 @@
+{% extends 'base.html' %}
+
+{% block title %}Raqamli Tuproqqal'a - Shahringizdagi barcha xizmatlar{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">
+            <i class="fas fa-city me-3"></i>
+            Raqamli Tuproqqal'a
+        </h1>
+        <p class="lead mb-4">
+            Shahringizdagi barcha xizmatlarni bir joyda toping va foydalaning
+        </p>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="input-group input-group-lg">
+                    <input type="text" class="form-control" placeholder="Qanday xizmat kerak?" id="searchInput">
+                    <button class="btn btn-light" type="button" id="searchBtn">
+                        <i class="fas fa-search me-2"></i>Qidirish
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">
+            <i class="fas fa-th-large me-2"></i>
+            Xizmatlar
+        </h2>
+        <div class="row">
+            <!-- Ovqatlanish joylari -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-primary">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h5 class="card-title">Ovqatlanish joylari</h5>
+                        <p class="card-text">Restoranlar, kafelar, fast food va boshqa ovqatlanish joylari. Menyu, narx va yetkazib berish xizmati.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sartarosh / Go'zallik saloni -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-pink">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h5 class="card-title">Sartarosh / Go'zallik</h5>
+                        <p class="card-text">Sartaroshxonalar, go'zallik salonlari. Online navbat olish, manzil va ish vaqti ma'lumotlari.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stomatologiya / Klinikalar -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-success">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <h5 class="card-title">Stomatologiya / Klinikalar</h5>
+                        <p class="card-text">Tish shifokorlari, tibbiy klinikalar. Shifokor jadvali, navbat olish va xizmat narxlari.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Uyga chaqirish xizmatlari -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-warning">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h5 class="card-title">Uyga chaqirish</h5>
+                        <p class="card-text">Sartarosh, ustalar, yetkazib beruvchilar va boshqa uyga chaqirish xizmatlari.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transport / Taxi -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-info">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h5 class="card-title">Transport / Taxi</h5>
+                        <p class="card-text">Taxi xizmatlari, avto servis markazlari va boshqa transport xizmatlari.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tozalash / Maishiy xizmatlar -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-secondary">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <h5 class="card-title">Tozalash / Maishiy</h5>
+                        <p class="card-text">Kir yuvish, uyni tozalash, texnika ta'miri va boshqa maishiy xizmatlar.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ijtimoiy yordam -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-danger">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h5 class="card-title">Ijtimoiy yordam</h5>
+                        <p class="card-text">Ehtiyojmandlarga yordam ulashish tizimi va volontyorlik xizmatlari.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mahalliy e'lonlar -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-dark">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h5 class="card-title">Mahalliy e'lonlar</h5>
+                        <p class="card-text">Ish o'rinlari, sotuvlar, e'lonlar va boshqa mahalliy yangiliklar.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Favqulodda xizmatlar -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card service-card h-100 text-center">
+                    <div class="card-body">
+                        <div class="service-icon text-danger">
+                            <i class="fas fa-ambulance"></i>
+                        </div>
+                        <h5 class="card-title">Favqulodda xizmatlar</h5>
+                        <p class="card-text">103, 101, 102, 1050 va joylashuv bo'yicha tez qo'ng'iroq xizmatlari.</p>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-arrow-right me-1"></i>Ko'rish
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="mb-4">
+                    <i class="fas fa-info-circle me-2"></i>
+                    Loyiha haqida
+                </h2>
+                <p class="lead">
+                    Raqamli Tuproqqal'a - bu shahringizdagi barcha xizmatlarni bir joyda to'plagan innovatsion platforma.
+                </p>
+                <p>
+                    Bizning maqsadimiz - foydalanuvchilarga eng qulay va tez usulda kerakli xizmatlarni topish imkonini berish.
+                    Joylashuvga qarab xizmatlarni filtrlash, real vaqtda ma'lumot olish va to'g'ridan-to'g'ri xizmat ko'rsatuvchilar bilan bog'lanish.
+                </p>
+                <div class="row mt-4">
+                    <div class="col-6">
+                        <div class="text-center">
+                            <h3 class="text-primary">1000+</h3>
+                            <p>Xizmat ko'rsatuvchilar</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="text-center">
+                            <h3 class="text-success">50K+</h3>
+                            <p>Mamnun foydalanuvchilar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="text-center">
+                    <i class="fas fa-mobile-alt" style="font-size: 15rem; color: #e9ecef;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">
+            <i class="fas fa-phone me-2"></i>
+            Aloqa
+        </h2>
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="row text-center">
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                                <h5>Telefon</h5>
+                                <p>+998 90 123 45 67</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <i class="fas fa-envelope fa-2x text-success mb-3"></i>
+                                <h5>Email</h5>
+                                <p>info@tuproqqala.uz</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <i class="fas fa-map-marker-alt fa-2x text-warning mb-3"></i>
+                                <h5>Manzil</h5>
+                                <p>Toshkent shahri</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+// Search functionality
+document.getElementById('searchBtn').addEventListener('click', function() {
+    const searchTerm = document.getElementById('searchInput').value;
+    if (searchTerm.trim()) {
+        // Here you can implement search functionality
+        alert('Qidiruv: ' + searchTerm);
+    }
+});
+
+document.getElementById('searchInput').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        document.getElementById('searchBtn').click();
+    }
+});
+</script>
+{% endblock %}
